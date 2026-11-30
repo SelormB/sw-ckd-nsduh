@@ -1,0 +1,3 @@
+mode: real; total run time: 41.7 min
+mean seconds per simulation replication (16 threads, n_train = 20000): NA
+training adults: 94391; test adults: 45133

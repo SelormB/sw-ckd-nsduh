@@ -1,0 +1,22 @@
+19:35:38  packages ready; 16 threads; output: /anvil/scratch/x-sbuaka/kd_nsduh 
+19:35:38  xgboost 3.4.1.1 is using the GPU (CUDA) 
+19:35:42  predictors found (22): age=CATAG6, sex=IRSEX, race=NEWRACE2, educ=IREDUHIGHST2, marital=IRMARIT, work=IRWRKSTAT, income=INCOME, county=COUTYP4, health=HEALTH, insured=IRINSUR4, poverty=POVERTY3, distress=SPDPSTYR, binge=BNGDRKMON, alcyr=ALCYR, cig=CIGMON, mj=MRJYR, coc=COCYR, her=HERYR, meth=METHAMYR, opioid=OPINMYR, arrest=BOOKED, mde=IRAMDEYR 
+19:35:42  reading 27 columns from NSDUH_2021_2023_Tab.txt ... 
+19:35:47  outcome IRSUITRYYR raw codes: 0:138129  1:1395 
+19:35:48  weight used: ANALWT2_C1 | outcome: IRSUITRYYR | strata/PSU: VESTR_C/VEREP 
+19:35:48  analytic sample: 139524 adults; weighted prevalence of attempt = 0.631% (unweighted cases: 1395) 
+19:35:48  temporal split: train = 2021,2022; test = 2023 
+19:35:48  fitting teacher + students on 94391 training adults (500 trees) ... 
+19:38:03  models fitted in 2.2 min 
+19:38:06  design-based bootstrap (1000 reps) ... 
+20:16:58  bootstrap draws with a missing metric: 0 (should be 0) 
+20:16:58  boosted teacher: 63 rounds chosen by early stopping 
+20:16:58  student distilled from RF uses 34 of 58 candidate terms 
+20:16:58  student distilled from GBM uses 30 of 58 candidate terms 
+20:17:01  saved figure fig1_calibration.png 
+20:17:01  saved figure fig2_tradeoff.png 
+20:17:19  saved the three learned risk functions to truth_cache.rds 
+20:17:19  mode: real; total run time: 41.7 min 
+20:17:19  mean seconds per simulation replication (16 threads, n_train = 20000): NA 
+20:17:19  training adults: 94391; test adults: 45133 
+20:17:19  DONE (real). Output folder: /anvil/scratch/x-sbuaka/kd_nsduh 

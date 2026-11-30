@@ -1,0 +1,7 @@
+run,set,n,cases,weighted_prev_pct
+kd_nsduh_pilot,train,94391,926,0.677
+kd_nsduh_pilot,test,45133,469,0.54
+kd_nsduh,train,94391,926,0.677
+kd_nsduh,test,45133,469,0.54
+kd_nsduh_noMDE,train,94391,926,0.677
+kd_nsduh_noMDE,test,45133,469,0.54

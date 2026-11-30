@@ -1,0 +1,19 @@
+#!/bin/bash
+#SBATCH -A cis260991-gpu
+#SBATCH -p gpu
+#SBATCH -N 1
+#SBATCH -n 1
+#SBATCH --gpus-per-node=1
+#SBATCH -c 16
+#SBATCH --mem=48G
+#SBATCH -t 02:00:00
+#SBATCH -J kd_noMDE
+#SBATCH -o logs/noMDE_%j.out
+# Real-data analysis with the boosted teacher on 1 GPU (forest + lasso students use the 16 CPU cores).
+module load modtree/cpu
+module load r/4.4.1
+cd /home/x-sbuaka/kd_nsduh
+export KD_OUT=$SCRATCH/kd_nsduh_noMDE KD_INCLUDE_MDE=FALSE KD_NTREES=500 KD_TEMPS=1,1.5,2 KD_DEVICE=cuda
+export KD_TRUTH=forest,boosted,additive KD_PREV=0.005,0.01,0.02,0.05,0.10
+export KD_MODE=real KD_BBOOT=1000
+Rscript kd_nsduh.R

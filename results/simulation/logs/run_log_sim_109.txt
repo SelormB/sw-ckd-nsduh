@@ -1,0 +1,38 @@
+10:21:01  packages ready; 16 threads; output: /anvil/scratch/x-sbuaka/kd_nsduh 
+10:21:01  xgboost 3.4.1.1 is using the GPU (CUDA) 
+10:21:01  predictors found (22): age=CATAG6, sex=IRSEX, race=NEWRACE2, educ=IREDUHIGHST2, marital=IRMARIT, work=IRWRKSTAT, income=INCOME, county=COUTYP4, health=HEALTH, insured=IRINSUR4, poverty=POVERTY3, distress=SPDPSTYR, binge=BNGDRKMON, alcyr=ALCYR, cig=CIGMON, mj=MRJYR, coc=COCYR, her=HERYR, meth=METHAMYR, opioid=OPINMYR, arrest=BOOKED, mde=IRAMDEYR 
+10:21:01  reading 27 columns from NSDUH_2021_2023_Tab.txt ... 
+10:21:07  outcome IRSUITRYYR raw codes: 0:138129  1:1395 
+10:21:07  weight used: ANALWT2_C1 | outcome: IRSUITRYYR | strata/PSU: VESTR_C/VEREP 
+10:21:07  analytic sample: 139524 adults; weighted prevalence of attempt = 0.631% (unweighted cases: 1395) 
+10:21:08  temporal split: train = 2021,2022; test = 2023 
+10:21:08  plasmode simulation: 25 replications (additive; prevalence 0.05) 
+10:23:36    truth additive, prevalence 0.050, rep 101 done (148 s) 
+10:25:32    truth additive, prevalence 0.050, rep 102 done (115 s) 
+10:27:18    truth additive, prevalence 0.050, rep 103 done (107 s) 
+10:29:05    truth additive, prevalence 0.050, rep 104 done (107 s) 
+10:30:51    truth additive, prevalence 0.050, rep 105 done (106 s) 
+10:32:32    truth additive, prevalence 0.050, rep 106 done (101 s) 
+10:34:20    truth additive, prevalence 0.050, rep 107 done (108 s) 
+10:36:10    truth additive, prevalence 0.050, rep 108 done (109 s) 
+10:38:01    truth additive, prevalence 0.050, rep 109 done (111 s) 
+10:39:50    truth additive, prevalence 0.050, rep 110 done (109 s) 
+10:42:00    truth additive, prevalence 0.050, rep 111 done (130 s) 
+10:43:46    truth additive, prevalence 0.050, rep 112 done (107 s) 
+10:45:41    truth additive, prevalence 0.050, rep 113 done (115 s) 
+10:47:45    truth additive, prevalence 0.050, rep 114 done (124 s) 
+10:49:30    truth additive, prevalence 0.050, rep 115 done (104 s) 
+10:51:23    truth additive, prevalence 0.050, rep 116 done (113 s) 
+10:53:09    truth additive, prevalence 0.050, rep 117 done (106 s) 
+10:54:56    truth additive, prevalence 0.050, rep 118 done (107 s) 
+10:56:44    truth additive, prevalence 0.050, rep 119 done (108 s) 
+10:58:36    truth additive, prevalence 0.050, rep 120 done (112 s) 
+11:00:26    truth additive, prevalence 0.050, rep 121 done (110 s) 
+11:02:17    truth additive, prevalence 0.050, rep 122 done (111 s) 
+11:04:29    truth additive, prevalence 0.050, rep 123 done (131 s) 
+11:06:23    truth additive, prevalence 0.050, rep 124 done (114 s) 
+11:08:12    truth additive, prevalence 0.050, rep 125 done (109 s) 
+11:08:12  mode: sim; total run time: 47.2 min 
+11:08:12  mean seconds per simulation replication (16 threads, n_train = 94391): 112.4 
+11:08:12  training adults: 94391; test adults: 45133 
+11:08:12  DONE (sim). Output folder: /anvil/scratch/x-sbuaka/kd_nsduh 

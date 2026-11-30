@@ -1,0 +1,14 @@
+08:58:17  packages ready; 5 threads; output: /anvil/scratch/x-sbuaka/kd_nsduh 
+08:58:17  xgboost 3.4.1.1 on CPU 
+08:58:17  predictors found (22): age=CATAG6, sex=IRSEX, race=NEWRACE2, educ=IREDUHIGHST2, marital=IRMARIT, work=IRWRKSTAT, income=INCOME, county=COUTYP4, health=HEALTH, insured=IRINSUR4, poverty=POVERTY3, distress=SPDPSTYR, binge=BNGDRKMON, alcyr=ALCYR, cig=CIGMON, mj=MRJYR, coc=COCYR, her=HERYR, meth=METHAMYR, opioid=OPINMYR, arrest=BOOKED, mde=IRAMDEYR 
+08:58:17  reading 27 columns from NSDUH_2021_2023_Tab.txt ... 
+08:58:24  outcome IRSUITRYYR raw codes: 0:138129  1:1395 
+08:58:25  weight used: ANALWT2_C1 | outcome: IRSUITRYYR | strata/PSU: VESTR_C/VEREP 
+08:58:25  analytic sample: 139524 adults; weighted prevalence of attempt = 0.631% (unweighted cases: 1395) 
+08:58:26  temporal split: train = 2021,2022; test = 2023 
+08:58:30  saved figure fig3_sim_calibration.png 
+08:58:32  saved figure fig4_sim_auprc.png 
+08:58:32  mode: combine; total run time: 0.3 min 
+08:58:32  mean seconds per simulation replication (5 threads, n_train = 20000): NA 
+08:58:32  training adults: 94391; test adults: 45133 
+08:58:32  DONE (combine). Output folder: /anvil/scratch/x-sbuaka/kd_nsduh 

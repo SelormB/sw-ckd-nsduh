@@ -1,0 +1,7 @@
+# raw NSDUH data (download separately; see data/README.md)
+data/*.txt
+data/*.zip
+*.tar.gz
+.DS_Store
+.Rhistory
+.RData

@@ -1,0 +1,38 @@
+09:48:03  packages ready; 16 threads; output: /anvil/scratch/x-sbuaka/kd_nsduh 
+09:48:04  xgboost 3.4.1.1 is using the GPU (CUDA) 
+09:48:04  predictors found (22): age=CATAG6, sex=IRSEX, race=NEWRACE2, educ=IREDUHIGHST2, marital=IRMARIT, work=IRWRKSTAT, income=INCOME, county=COUTYP4, health=HEALTH, insured=IRINSUR4, poverty=POVERTY3, distress=SPDPSTYR, binge=BNGDRKMON, alcyr=ALCYR, cig=CIGMON, mj=MRJYR, coc=COCYR, her=HERYR, meth=METHAMYR, opioid=OPINMYR, arrest=BOOKED, mde=IRAMDEYR 
+09:48:04  reading 27 columns from NSDUH_2021_2023_Tab.txt ... 
+09:48:10  outcome IRSUITRYYR raw codes: 0:138129  1:1395 
+09:48:10  weight used: ANALWT2_C1 | outcome: IRSUITRYYR | strata/PSU: VESTR_C/VEREP 
+09:48:10  analytic sample: 139524 adults; weighted prevalence of attempt = 0.631% (unweighted cases: 1395) 
+09:48:10  temporal split: train = 2021,2022; test = 2023 
+09:48:11  plasmode simulation: 25 replications (forest; prevalence 0.01) 
+09:50:19    truth forest, prevalence 0.010, rep 126 done (128 s) 
+09:52:30    truth forest, prevalence 0.010, rep 127 done (131 s) 
+09:55:09    truth forest, prevalence 0.010, rep 128 done (159 s) 
+09:57:50    truth forest, prevalence 0.010, rep 129 done (160 s) 
+09:59:42    truth forest, prevalence 0.010, rep 130 done (112 s) 
+10:01:34    truth forest, prevalence 0.010, rep 131 done (112 s) 
+10:03:46    truth forest, prevalence 0.010, rep 132 done (132 s) 
+10:05:55    truth forest, prevalence 0.010, rep 133 done (129 s) 
+10:08:29    truth forest, prevalence 0.010, rep 134 done (154 s) 
+10:10:50    truth forest, prevalence 0.010, rep 135 done (141 s) 
+10:13:02    truth forest, prevalence 0.010, rep 136 done (132 s) 
+10:15:02    truth forest, prevalence 0.010, rep 137 done (120 s) 
+10:17:26    truth forest, prevalence 0.010, rep 138 done (144 s) 
+10:19:38    truth forest, prevalence 0.010, rep 139 done (132 s) 
+10:21:52    truth forest, prevalence 0.010, rep 140 done (134 s) 
+10:24:02    truth forest, prevalence 0.010, rep 141 done (130 s) 
+10:26:08    truth forest, prevalence 0.010, rep 142 done (126 s) 
+10:28:09    truth forest, prevalence 0.010, rep 143 done (121 s) 
+10:30:15    truth forest, prevalence 0.010, rep 144 done (126 s) 
+10:32:13    truth forest, prevalence 0.010, rep 145 done (118 s) 
+10:34:23    truth forest, prevalence 0.010, rep 146 done (130 s) 
+10:36:28    truth forest, prevalence 0.010, rep 147 done (125 s) 
+10:39:03    truth forest, prevalence 0.010, rep 148 done (155 s) 
+10:41:07    truth forest, prevalence 0.010, rep 149 done (124 s) 
+10:43:06    truth forest, prevalence 0.010, rep 150 done (119 s) 
+10:43:06  mode: sim; total run time: 55.1 min 
+10:43:06  mean seconds per simulation replication (16 threads, n_train = 94391): 131.3 
+10:43:06  training adults: 94391; test adults: 45133 
+10:43:06  DONE (sim). Output folder: /anvil/scratch/x-sbuaka/kd_nsduh 
