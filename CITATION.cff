@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Survey-weighted calibrated knowledge distillation (SW-CKD) for a rare outcome: adult suicide attempt in NSDUH 2021-2023"
+type: software
+authors:
+  - family-names: Buaka
+    given-names: Selorm
+    affiliation: "University of Northern Colorado"
+    orcid: "https://orcid.org/0009-0005-3991-4859"
+repository-code: "https://github.com/SelormB/sw-ckd-nsduh"
+date-released: 2026-11-29
+keywords:
+  - knowledge distillation
+  - class imbalance
+  - survey statistics
+  - calibration
+  - NSDUH
+  - suicide prevention
