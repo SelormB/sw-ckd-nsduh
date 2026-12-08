@@ -21,7 +21,8 @@
 11. [Reproducing the study](#reproducing-the-study)
 12. [Repository layout and file guide](#repository-layout-and-file-guide)
 13. [How to cite](#how-to-cite)
-14. [Data use](#data-use)
+14. [References](#references)
+15. [Data use](#data-use)
 
 ---
 
@@ -373,6 +374,25 @@ results/
 > Buaka, S. (2026). *Survey-weighted calibrated knowledge distillation (SW-CKD) for a rare outcome: adult suicide attempt in NSDUH 2021–2023* [Code and results]. GitHub. https://github.com/SelormB/sw-ckd-nsduh
 
 A machine-readable version is in `CITATION.cff`; GitHub shows it under "Cite this repository".
+
+## References
+
+1. Center for Behavioral Health Statistics and Quality. National Survey on Drug Use and Health (NSDUH) public-use data files, 2021–2023. Substance Abuse and Mental Health Services Administration.
+2. Chen, T., & Guestrin, C. (2016). XGBoost: A scalable tree boosting system. *Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining*, 785–794.
+3. Franklin, J. M., Schneeweiss, S., Polinski, J. M., & Rassen, J. A. (2014). Plasmode simulation for the evaluation of pharmacoepidemiologic methods in complex healthcare databases. *Computational Statistics & Data Analysis*, 72, 219–226.
+4. Friedman, J., Hastie, T., & Tibshirani, R. (2010). Regularization paths for generalized linear models via coordinate descent. *Journal of Statistical Software*, 33(1), 1–22.
+5. Hinton, G., Vinyals, O., & Dean, J. (2015). Distilling the knowledge in a neural network. arXiv:1503.02531.
+6. King, G., & Zeng, L. (2001). Logistic regression in rare events data. *Political Analysis*, 9(2), 137–163.
+7. Morris, T. P., White, I. R., & Crowther, M. J. (2019). Using simulation studies to evaluate statistical methods. *Statistics in Medicine*, 38(11), 2074–2102.
+8. Rao, J. N. K., & Wu, C. F. J. (1988). Resampling inference with complex survey data. *Journal of the American Statistical Association*, 83(401), 231–241.
+9. Saito, T., & Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. *PLoS ONE*, 10(3), e0118432.
+10. Van Calster, B., McLernon, D. J., van Smeden, M., Wynants, L., & Steyerberg, E. W. (2019). Calibration: the Achilles heel of predictive analytics. *BMC Medicine*, 17, 230.
+11. van den Goorbergh, R., van Smeden, M., Timmerman, D., & Van Calster, B. (2022). The harm of class imbalance corrections for risk prediction models: illustration and simulation using logistic regression. *Journal of the American Medical Informatics Association*, 29(9), 1525–1534.
+12. Vickers, A. J., & Elkin, E. B. (2006). Decision curve analysis: a novel method for evaluating prediction models. *Medical Decision Making*, 26(6), 565–574.
+13. Wright, M. N., & Ziegler, A. (2017). ranger: A fast implementation of random forests for high dimensional data in C++ and R. *Journal of Statistical Software*, 77(1), 1–17.
+14. Zadrozny, B., & Elkan, C. (2002). Transforming classifier scores into accurate multiclass probability estimates. *Proceedings of the 8th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining*, 694–699.
+
+Software: R packages `ranger`, `xgboost`, `glmnet`, `Matrix`, `data.table` and `ggplot2` (exact versions in `results/real_data/*/sessionInfo.txt`).
 
 ---
 
