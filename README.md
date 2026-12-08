@@ -371,7 +371,7 @@ results/
 
 ## How to cite
 
-> Buaka, S. (2026). *Survey-weighted calibrated knowledge distillation (SW-CKD) for a rare outcome: adult suicide attempt in NSDUH 2021–2023* [Code and results]. GitHub. https://github.com/SelormB/sw-ckd-nsduh
+> Buaka, S. (2026). *Survey-weighted calibrated knowledge distillation (SW-CKD) for a rare outcome: adult suicide attempt in NSDUH 2021–2023* [Code and results]. GitHub. https://github.com/SelormBuaka/sw-ckd-nsduh
 
 A machine-readable version is in `CITATION.cff`; GitHub shows it under "Cite this repository".
 
